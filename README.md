@@ -25,7 +25,7 @@ A real-time AI-powered pushup form analyzer using YOLOv8 pose estimation. It sco
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.8 
 - Webcam
 
 ### Install dependencies
