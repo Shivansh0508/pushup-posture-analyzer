@@ -104,6 +104,7 @@ The **overall score** is the average of all four segment scores.
 
 ---
 
+
 ## Troubleshooting
 
 | Problem | Fix |
